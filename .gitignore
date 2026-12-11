@@ -24,5 +24,8 @@ npm-debug.log*
 *.pem
 *.key
 
-# Local runtime logs
+# Local runtime logs & generated tenant state
 *.log
+backend/data/dna/
+backend/data/b2b_tenants.json
+
