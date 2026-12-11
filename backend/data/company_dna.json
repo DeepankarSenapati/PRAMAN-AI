@@ -1,0 +1,708 @@
+{
+  "organization": "Mahindra & Mahindra Ltd. \u2014 Auto & Farm Sector (Strategic Sourcing & ZBC)",
+  "currency": "INR",
+  "version": "2026.12-Q4",
+  "clusters": {
+    "chakan_pune": {
+      "id": "chakan_pune",
+      "name": "Chakan / Pune Auto Cluster",
+      "division": "Auto Sector (SUV / Born Electric)",
+      "labor_rate_inr_hr": 295.0,
+      "skilled_tech_rate_inr_hr": 410.0,
+      "power_tariff_inr_kwh": 9.6,
+      "factory_overhead_pct": 13.5,
+      "sga_pct": 6.5,
+      "target_supplier_margin_pct": 9.5,
+      "default_oee_pct": 85.0,
+      "logistics_per_kg_inr": 4.8,
+      "machine_hour_rates": {
+        "HPDC_650T": {
+          "name": "650T Cold Chamber HPDC",
+          "mhr_inr": 1950.0,
+          "tonnage": 650,
+          "process": "Casting"
+        },
+        "HPDC_850T": {
+          "name": "850T Cold Chamber HPDC",
+          "mhr_inr": 2480.0,
+          "tonnage": 850,
+          "process": "Casting"
+        },
+        "HPDC_1200T": {
+          "name": "1200T Cold Chamber HPDC",
+          "mhr_inr": 3350.0,
+          "tonnage": 1200,
+          "process": "Casting"
+        },
+        "TRIM_PRESS_60T": {
+          "name": "60T Hydraulic Trim Press",
+          "mhr_inr": 520.0,
+          "tonnage": 60,
+          "process": "Casting"
+        },
+        "SHOT_BLAST": {
+          "name": "Tumblast Shot Blasting",
+          "mhr_inr": 640.0,
+          "tonnage": 0,
+          "process": "Finishing"
+        },
+        "CNC_VMC_3AXIS": {
+          "name": "3-Axis CNC Vertical Machining Center",
+          "mhr_inr": 980.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "CNC_HMC_4AXIS": {
+          "name": "4-Axis CNC Horizontal Machining Center",
+          "mhr_inr": 1480.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "CNC_5AXIS": {
+          "name": "5-Axis Simultaneous CNC Mill",
+          "mhr_inr": 2350.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "CNC_TURNING": {
+          "name": "CNC Turning Center",
+          "mhr_inr": 860.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "FORGE_PRESS_1600T": {
+          "name": "1600T Mechanical Forging Press",
+          "mhr_inr": 3100.0,
+          "tonnage": 1600,
+          "process": "Forging"
+        },
+        "FORGE_PRESS_2500T": {
+          "name": "2500T Mechanical Forging Press",
+          "mhr_inr": 4450.0,
+          "tonnage": 2500,
+          "process": "Forging"
+        },
+        "INDUCTION_HEATER": {
+          "name": "Billet Induction Heating Furnace",
+          "mhr_inr": 890.0,
+          "tonnage": 0,
+          "process": "Forging"
+        },
+        "HEAT_TREAT_BATCH": {
+          "name": "Continuous Quench & Temper Furnace",
+          "mhr_inr": 1150.0,
+          "tonnage": 0,
+          "process": "Heat Treatment"
+        },
+        "STAMP_PRESS_400T": {
+          "name": "400T Progressive Stamping Press",
+          "mhr_inr": 1620.0,
+          "tonnage": 400,
+          "process": "Sheet Metal"
+        },
+        "STAMP_PRESS_800T": {
+          "name": "800T Transfer / Progressive Press",
+          "mhr_inr": 2650.0,
+          "tonnage": 800,
+          "process": "Sheet Metal"
+        },
+        "ROBOTIC_MIG": {
+          "name": "6-Axis Robotic MIG Welding Cell",
+          "mhr_inr": 1340.0,
+          "tonnage": 0,
+          "process": "Fabrication"
+        },
+        "LASER_CUTTER_6KW": {
+          "name": "6kW Fiber Laser Blank Cutter",
+          "mhr_inr": 1750.0,
+          "tonnage": 0,
+          "process": "Sheet Metal"
+        },
+        "ECOAT_LINE": {
+          "name": "CED / E-Coat Surface Protection Line",
+          "mhr_inr": 1220.0,
+          "tonnage": 0,
+          "process": "Coating"
+        },
+        "KOMAX_CUT_CRIMP": {
+          "name": "Komax Automatic Cut-Strip-Crimp Line",
+          "mhr_inr": 940.0,
+          "tonnage": 0,
+          "process": "Wiring Harness"
+        },
+        "ULTRASONIC_SPLICE": {
+          "name": "Schunk Ultrasonic Wire Splicing Cell",
+          "mhr_inr": 720.0,
+          "tonnage": 0,
+          "process": "Wiring Harness"
+        },
+        "HARNESS_BOARD": {
+          "name": "Ergonomic Harness Routing & Taping Jig",
+          "mhr_inr": 320.0,
+          "tonnage": 0,
+          "process": "Wiring Harness"
+        },
+        "INJ_MOLD_350T": {
+          "name": "350T Electric Insert Overmolding Press",
+          "mhr_inr": 1460.0,
+          "tonnage": 350,
+          "process": "EV Polymer"
+        },
+        "BUSBAR_STAMP_160T": {
+          "name": "160T High-Speed Servo Busbar Press",
+          "mhr_inr": 1390.0,
+          "tonnage": 160,
+          "process": "EV Busbar"
+        },
+        "LEAK_CMM_TEST": {
+          "name": "Automated Helium Leak / CMM / EOL Test Rig",
+          "mhr_inr": 880.0,
+          "tonnage": 0,
+          "process": "Quality / EOL"
+        }
+      }
+    },
+    "chennai_mrv": {
+      "id": "chennai_mrv",
+      "name": "Chennai / MRV EV Hub",
+      "division": "Mahindra Research Valley & EV Powertrain",
+      "labor_rate_inr_hr": 280.0,
+      "skilled_tech_rate_inr_hr": 395.0,
+      "power_tariff_inr_kwh": 8.9,
+      "factory_overhead_pct": 12.8,
+      "sga_pct": 6.2,
+      "target_supplier_margin_pct": 9.0,
+      "default_oee_pct": 86.0,
+      "logistics_per_kg_inr": 4.2,
+      "machine_hour_rates": {
+        "HPDC_650T": {
+          "name": "650T Cold Chamber HPDC",
+          "mhr_inr": 1880.0,
+          "tonnage": 650,
+          "process": "Casting"
+        },
+        "HPDC_850T": {
+          "name": "850T Cold Chamber HPDC",
+          "mhr_inr": 2390.0,
+          "tonnage": 850,
+          "process": "Casting"
+        },
+        "HPDC_1200T": {
+          "name": "1200T Cold Chamber HPDC",
+          "mhr_inr": 3220.0,
+          "tonnage": 1200,
+          "process": "Casting"
+        },
+        "TRIM_PRESS_60T": {
+          "name": "60T Hydraulic Trim Press",
+          "mhr_inr": 495.0,
+          "tonnage": 60,
+          "process": "Casting"
+        },
+        "SHOT_BLAST": {
+          "name": "Tumblast Shot Blasting",
+          "mhr_inr": 610.0,
+          "tonnage": 0,
+          "process": "Finishing"
+        },
+        "CNC_VMC_3AXIS": {
+          "name": "3-Axis CNC Vertical Machining Center",
+          "mhr_inr": 940.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "CNC_HMC_4AXIS": {
+          "name": "4-Axis CNC Horizontal Machining Center",
+          "mhr_inr": 1410.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "CNC_5AXIS": {
+          "name": "5-Axis Simultaneous CNC Mill",
+          "mhr_inr": 2250.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "CNC_TURNING": {
+          "name": "CNC Turning Center",
+          "mhr_inr": 820.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "FORGE_PRESS_1600T": {
+          "name": "1600T Mechanical Forging Press",
+          "mhr_inr": 2980.0,
+          "tonnage": 1600,
+          "process": "Forging"
+        },
+        "FORGE_PRESS_2500T": {
+          "name": "2500T Mechanical Forging Press",
+          "mhr_inr": 4280.0,
+          "tonnage": 2500,
+          "process": "Forging"
+        },
+        "INDUCTION_HEATER": {
+          "name": "Billet Induction Heating Furnace",
+          "mhr_inr": 850.0,
+          "tonnage": 0,
+          "process": "Forging"
+        },
+        "HEAT_TREAT_BATCH": {
+          "name": "Continuous Quench & Temper Furnace",
+          "mhr_inr": 1090.0,
+          "tonnage": 0,
+          "process": "Heat Treatment"
+        },
+        "STAMP_PRESS_400T": {
+          "name": "400T Progressive Stamping Press",
+          "mhr_inr": 1560.0,
+          "tonnage": 400,
+          "process": "Sheet Metal"
+        },
+        "STAMP_PRESS_800T": {
+          "name": "800T Transfer / Progressive Press",
+          "mhr_inr": 2540.0,
+          "tonnage": 800,
+          "process": "Sheet Metal"
+        },
+        "ROBOTIC_MIG": {
+          "name": "6-Axis Robotic MIG Welding Cell",
+          "mhr_inr": 1290.0,
+          "tonnage": 0,
+          "process": "Fabrication"
+        },
+        "LASER_CUTTER_6KW": {
+          "name": "6kW Fiber Laser Blank Cutter",
+          "mhr_inr": 1680.0,
+          "tonnage": 0,
+          "process": "Sheet Metal"
+        },
+        "ECOAT_LINE": {
+          "name": "CED / E-Coat Surface Protection Line",
+          "mhr_inr": 1170.0,
+          "tonnage": 0,
+          "process": "Coating"
+        },
+        "KOMAX_CUT_CRIMP": {
+          "name": "Komax Automatic Cut-Strip-Crimp Line",
+          "mhr_inr": 890.0,
+          "tonnage": 0,
+          "process": "Wiring Harness"
+        },
+        "ULTRASONIC_SPLICE": {
+          "name": "Schunk Ultrasonic Wire Splicing Cell",
+          "mhr_inr": 690.0,
+          "tonnage": 0,
+          "process": "Wiring Harness"
+        },
+        "HARNESS_BOARD": {
+          "name": "Ergonomic Harness Routing & Taping Jig",
+          "mhr_inr": 300.0,
+          "tonnage": 0,
+          "process": "Wiring Harness"
+        },
+        "INJ_MOLD_350T": {
+          "name": "350T Electric Insert Overmolding Press",
+          "mhr_inr": 1410.0,
+          "tonnage": 350,
+          "process": "EV Polymer"
+        },
+        "BUSBAR_STAMP_160T": {
+          "name": "160T High-Speed Servo Busbar Press",
+          "mhr_inr": 1320.0,
+          "tonnage": 160,
+          "process": "EV Busbar"
+        },
+        "LEAK_CMM_TEST": {
+          "name": "Automated Helium Leak / CMM / EOL Test Rig",
+          "mhr_inr": 840.0,
+          "tonnage": 0,
+          "process": "Quality / EOL"
+        }
+      }
+    },
+    "nashik": {
+      "id": "nashik",
+      "name": "Nashik Manufacturing Hub",
+      "division": "Auto Sector (Scorpio-N / Thar / Bolero)",
+      "labor_rate_inr_hr": 265.0,
+      "skilled_tech_rate_inr_hr": 370.0,
+      "power_tariff_inr_kwh": 9.3,
+      "factory_overhead_pct": 12.5,
+      "sga_pct": 6.0,
+      "target_supplier_margin_pct": 9.0,
+      "default_oee_pct": 84.0,
+      "logistics_per_kg_inr": 5.4,
+      "machine_hour_rates": {
+        "HPDC_650T": {
+          "name": "650T Cold Chamber HPDC",
+          "mhr_inr": 1840.0,
+          "tonnage": 650,
+          "process": "Casting"
+        },
+        "HPDC_850T": {
+          "name": "850T Cold Chamber HPDC",
+          "mhr_inr": 2340.0,
+          "tonnage": 850,
+          "process": "Casting"
+        },
+        "HPDC_1200T": {
+          "name": "1200T Cold Chamber HPDC",
+          "mhr_inr": 3180.0,
+          "tonnage": 1200,
+          "process": "Casting"
+        },
+        "TRIM_PRESS_60T": {
+          "name": "60T Hydraulic Trim Press",
+          "mhr_inr": 485.0,
+          "tonnage": 60,
+          "process": "Casting"
+        },
+        "SHOT_BLAST": {
+          "name": "Tumblast Shot Blasting",
+          "mhr_inr": 590.0,
+          "tonnage": 0,
+          "process": "Finishing"
+        },
+        "CNC_VMC_3AXIS": {
+          "name": "3-Axis CNC Vertical Machining Center",
+          "mhr_inr": 910.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "CNC_HMC_4AXIS": {
+          "name": "4-Axis CNC Horizontal Machining Center",
+          "mhr_inr": 1380.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "CNC_5AXIS": {
+          "name": "5-Axis Simultaneous CNC Mill",
+          "mhr_inr": 2210.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "CNC_TURNING": {
+          "name": "CNC Turning Center",
+          "mhr_inr": 800.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "FORGE_PRESS_1600T": {
+          "name": "1600T Mechanical Forging Press",
+          "mhr_inr": 2920.0,
+          "tonnage": 1600,
+          "process": "Forging"
+        },
+        "FORGE_PRESS_2500T": {
+          "name": "2500T Mechanical Forging Press",
+          "mhr_inr": 4190.0,
+          "tonnage": 2500,
+          "process": "Forging"
+        },
+        "INDUCTION_HEATER": {
+          "name": "Billet Induction Heating Furnace",
+          "mhr_inr": 840.0,
+          "tonnage": 0,
+          "process": "Forging"
+        },
+        "HEAT_TREAT_BATCH": {
+          "name": "Continuous Quench & Temper Furnace",
+          "mhr_inr": 1080.0,
+          "tonnage": 0,
+          "process": "Heat Treatment"
+        },
+        "STAMP_PRESS_400T": {
+          "name": "400T Progressive Stamping Press",
+          "mhr_inr": 1520.0,
+          "tonnage": 400,
+          "process": "Sheet Metal"
+        },
+        "STAMP_PRESS_800T": {
+          "name": "800T Transfer / Progressive Press",
+          "mhr_inr": 2490.0,
+          "tonnage": 800,
+          "process": "Sheet Metal"
+        },
+        "ROBOTIC_MIG": {
+          "name": "6-Axis Robotic MIG Welding Cell",
+          "mhr_inr": 1260.0,
+          "tonnage": 0,
+          "process": "Fabrication"
+        },
+        "LASER_CUTTER_6KW": {
+          "name": "6kW Fiber Laser Blank Cutter",
+          "mhr_inr": 1640.0,
+          "tonnage": 0,
+          "process": "Sheet Metal"
+        },
+        "ECOAT_LINE": {
+          "name": "CED / E-Coat Surface Protection Line",
+          "mhr_inr": 1150.0,
+          "tonnage": 0,
+          "process": "Coating"
+        },
+        "KOMAX_CUT_CRIMP": {
+          "name": "Komax Automatic Cut-Strip-Crimp Line",
+          "mhr_inr": 870.0,
+          "tonnage": 0,
+          "process": "Wiring Harness"
+        },
+        "ULTRASONIC_SPLICE": {
+          "name": "Schunk Ultrasonic Wire Splicing Cell",
+          "mhr_inr": 670.0,
+          "tonnage": 0,
+          "process": "Wiring Harness"
+        },
+        "HARNESS_BOARD": {
+          "name": "Ergonomic Harness Routing & Taping Jig",
+          "mhr_inr": 290.0,
+          "tonnage": 0,
+          "process": "Wiring Harness"
+        },
+        "INJ_MOLD_350T": {
+          "name": "350T Electric Insert Overmolding Press",
+          "mhr_inr": 1380.0,
+          "tonnage": 350,
+          "process": "EV Polymer"
+        },
+        "BUSBAR_STAMP_160T": {
+          "name": "160T High-Speed Servo Busbar Press",
+          "mhr_inr": 1290.0,
+          "tonnage": 160,
+          "process": "EV Busbar"
+        },
+        "LEAK_CMM_TEST": {
+          "name": "Automated Helium Leak / CMM / EOL Test Rig",
+          "mhr_inr": 810.0,
+          "tonnage": 0,
+          "process": "Quality / EOL"
+        }
+      }
+    },
+    "zaheerabad": {
+      "id": "zaheerabad",
+      "name": "Zaheerabad FES & LCV Cluster",
+      "division": "Farm Equipment Sector & Commercial Vehicles",
+      "labor_rate_inr_hr": 245.0,
+      "skilled_tech_rate_inr_hr": 345.0,
+      "power_tariff_inr_kwh": 8.4,
+      "factory_overhead_pct": 11.8,
+      "sga_pct": 5.8,
+      "target_supplier_margin_pct": 8.8,
+      "default_oee_pct": 83.0,
+      "logistics_per_kg_inr": 5.8,
+      "machine_hour_rates": {
+        "HPDC_650T": {
+          "name": "650T Cold Chamber HPDC",
+          "mhr_inr": 1760.0,
+          "tonnage": 650,
+          "process": "Casting"
+        },
+        "HPDC_850T": {
+          "name": "850T Cold Chamber HPDC",
+          "mhr_inr": 2250.0,
+          "tonnage": 850,
+          "process": "Casting"
+        },
+        "HPDC_1200T": {
+          "name": "1200T Cold Chamber HPDC",
+          "mhr_inr": 3050.0,
+          "tonnage": 1200,
+          "process": "Casting"
+        },
+        "TRIM_PRESS_60T": {
+          "name": "60T Hydraulic Trim Press",
+          "mhr_inr": 460.0,
+          "tonnage": 60,
+          "process": "Casting"
+        },
+        "SHOT_BLAST": {
+          "name": "Tumblast Shot Blasting",
+          "mhr_inr": 560.0,
+          "tonnage": 0,
+          "process": "Finishing"
+        },
+        "CNC_VMC_3AXIS": {
+          "name": "3-Axis CNC Vertical Machining Center",
+          "mhr_inr": 870.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "CNC_HMC_4AXIS": {
+          "name": "4-Axis CNC Horizontal Machining Center",
+          "mhr_inr": 1320.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "CNC_5AXIS": {
+          "name": "5-Axis Simultaneous CNC Mill",
+          "mhr_inr": 2120.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "CNC_TURNING": {
+          "name": "CNC Turning Center",
+          "mhr_inr": 760.0,
+          "tonnage": 0,
+          "process": "Machining"
+        },
+        "FORGE_PRESS_1600T": {
+          "name": "1600T Mechanical Forging Press",
+          "mhr_inr": 2800.0,
+          "tonnage": 1600,
+          "process": "Forging"
+        },
+        "FORGE_PRESS_2500T": {
+          "name": "2500T Mechanical Forging Press",
+          "mhr_inr": 4020.0,
+          "tonnage": 2500,
+          "process": "Forging"
+        },
+        "INDUCTION_HEATER": {
+          "name": "Billet Induction Heating Furnace",
+          "mhr_inr": 800.0,
+          "tonnage": 0,
+          "process": "Forging"
+        },
+        "HEAT_TREAT_BATCH": {
+          "name": "Continuous Quench & Temper Furnace",
+          "mhr_inr": 1030.0,
+          "tonnage": 0,
+          "process": "Heat Treatment"
+        },
+        "STAMP_PRESS_400T": {
+          "name": "400T Progressive Stamping Press",
+          "mhr_inr": 1450.0,
+          "tonnage": 400,
+          "process": "Sheet Metal"
+        },
+        "STAMP_PRESS_800T": {
+          "name": "800T Transfer / Progressive Press",
+          "mhr_inr": 2380.0,
+          "tonnage": 800,
+          "process": "Sheet Metal"
+        },
+        "ROBOTIC_MIG": {
+          "name": "6-Axis Robotic MIG Welding Cell",
+          "mhr_inr": 1210.0,
+          "tonnage": 0,
+          "process": "Fabrication"
+        },
+        "LASER_CUTTER_6KW": {
+          "name": "6kW Fiber Laser Blank Cutter",
+          "mhr_inr": 1580.0,
+          "tonnage": 0,
+          "process": "Sheet Metal"
+        },
+        "ECOAT_LINE": {
+          "name": "CED / E-Coat Surface Protection Line",
+          "mhr_inr": 1100.0,
+          "tonnage": 0,
+          "process": "Coating"
+        },
+        "KOMAX_CUT_CRIMP": {
+          "name": "Komax Automatic Cut-Strip-Crimp Line",
+          "mhr_inr": 830.0,
+          "tonnage": 0,
+          "process": "Wiring Harness"
+        },
+        "ULTRASONIC_SPLICE": {
+          "name": "Schunk Ultrasonic Wire Splicing Cell",
+          "mhr_inr": 640.0,
+          "tonnage": 0,
+          "process": "Wiring Harness"
+        },
+        "HARNESS_BOARD": {
+          "name": "Ergonomic Harness Routing & Taping Jig",
+          "mhr_inr": 275.0,
+          "tonnage": 0,
+          "process": "Wiring Harness"
+        },
+        "INJ_MOLD_350T": {
+          "name": "350T Electric Insert Overmolding Press",
+          "mhr_inr": 1330.0,
+          "tonnage": 350,
+          "process": "EV Polymer"
+        },
+        "BUSBAR_STAMP_160T": {
+          "name": "160T High-Speed Servo Busbar Press",
+          "mhr_inr": 1240.0,
+          "tonnage": 160,
+          "process": "EV Busbar"
+        },
+        "LEAK_CMM_TEST": {
+          "name": "Automated Helium Leak / CMM / EOL Test Rig",
+          "mhr_inr": 780.0,
+          "tonnage": 0,
+          "process": "Quality / EOL"
+        }
+      }
+    }
+  },
+  "materials": {
+    "ADC12": {
+      "code": "ADC12",
+      "name": "Aluminum Alloy ADC12 / AlSi9Cu3 (HPDC)",
+      "rate_inr_kg": 268.0,
+      "scrap_recovery_pct": 72.0,
+      "density_g_cm3": 2.71,
+      "index_source": "LME + Nalco/Hindalco Dec 2026 Spot"
+    },
+    "A356_T6": {
+      "code": "A356_T6",
+      "name": "Structural Aluminum A356-T6 (GDC/LPDC)",
+      "rate_inr_kg": 296.0,
+      "scrap_recovery_pct": 74.0,
+      "density_g_cm3": 2.68,
+      "index_source": "LME + Domestic Ingot Index"
+    },
+    "42CrMo4": {
+      "code": "42CrMo4",
+      "name": "Forging Alloy Steel 42CrMo4 / EN19",
+      "rate_inr_kg": 118.0,
+      "scrap_recovery_pct": 36.0,
+      "density_g_cm3": 7.85,
+      "index_source": "JSW / Mahindra Sanyo Special Steel Index"
+    },
+    "HSLA_340": {
+      "code": "HSLA_340",
+      "name": "High-Strength Low-Alloy Coil HSLA 340 / DP590",
+      "rate_inr_kg": 88.0,
+      "scrap_recovery_pct": 42.0,
+      "density_g_cm3": 7.85,
+      "index_source": "Tata Steel / AMNS India Auto Coil Index"
+    },
+    "ETP_CU": {
+      "code": "ETP_CU",
+      "name": "Electrolytic Tough Pitch Copper C11000 (Busbar/Wire)",
+      "rate_inr_kg": 915.0,
+      "scrap_recovery_pct": 84.0,
+      "density_g_cm3": 8.96,
+      "index_source": "LME Copper + Hindalco Birla Copper"
+    },
+    "PPS_GF40": {
+      "code": "PPS_GF40",
+      "name": "EV High-Temp Polymer PPS-GF40 (Overmold)",
+      "rate_inr_kg": 485.0,
+      "scrap_recovery_pct": 12.0,
+      "density_g_cm3": 1.65,
+      "index_source": "Toray / Celanese India Resin Contract"
+    },
+    "SG500_7": {
+      "code": "SG500_7",
+      "name": "Ductile Cast Iron SG500/7",
+      "rate_inr_kg": 94.0,
+      "scrap_recovery_pct": 45.0,
+      "density_g_cm3": 7.15,
+      "index_source": "Domestic Pig Iron + Ferro-Silicon Index"
+    }
+  },
+  "commercial_guardrails": {
+    "max_acceptable_variance_pct": 5.0,
+    "default_program_life_years": 5,
+    "default_batch_size": 2500,
+    "quality_rejection_cap_pct": 1.8,
+    "packaging_pct_of_mfg": 1.6
+  }
+}
