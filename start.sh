@@ -4,12 +4,13 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "$0")" && pwd)"
 export GOOGLE_APPLICATION_CREDENTIALS="${GOOGLE_APPLICATION_CREDENTIALS:-/Users/deepankar/Desktop/SALES-MAI/salesmaiserviceaccountsall/service-account-uat.json}"
 
-echo "================================================================"
-echo "  MAHINDRA PRAMAN-AI | Sovereign Local ZBC & RFQ Execution OS"
-echo "  Model: gemini-4-hydrogen (Local Service Account Auth)"
-echo "  Backend:  http://127.0.0.1:8000"
-echo "  Frontend: http://127.0.0.1:5173"
-echo "================================================================"
+echo "========================================================================"
+echo "  PRAMAN-AI v2.0 | Sovereign Multi-Vertical Cost Intelligence & B2B API"
+echo "  Active Plugins:  PRAMAN-BUILD | SOLAR | CLAIM | FREIGHT | AUTO"
+echo "  AI Model:        gemini-4-hydrogen (100% Local Service Account Auth)"
+echo "  Frontend UI:     http://127.0.0.1:5173"
+echo "  Backend & API:   http://127.0.0.1:8000  (B2B API: /api/v1/audit)"
+echo "========================================================================"
 
 cleanup() {
   echo ""
